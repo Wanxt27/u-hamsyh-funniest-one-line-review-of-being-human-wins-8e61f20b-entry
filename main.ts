@@ -1,9 +1,10 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Draft review line: honest, but the joke can land harder.
+// Final review: product-review framing, three escalating complaints,
+// and a verdict that doubles as the punchline before the rating.
 const review =
-  "Being human has nice views and free air, but the maintenance is constant and I am tired most of the time ★★☆☆☆";
+  "Great graphics, free oxygen, but the tutorial never ends, sleep needs nightly charging, and every update adds back pain — would not human again ★★☆☆☆";
 
 function checkLine(line) {
   const characters = [...line].length;
